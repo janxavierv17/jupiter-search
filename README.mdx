@@ -1,0 +1,61 @@
+## Why Docker for the project?
+
+By using Docker, we can ensure that all dependencies and services are installed and configured correctly without worrying about conflicting versions or missing dependencies on the host machine.
+
+## Running the dockerized repository
+
+This project uses Docker to containerize the `postgres`, `api`, and `ui` services. Follow the steps below to get started with the repository.
+
+## Requirements
+
+-   [Docker desktop](https://docs.docker.com/desktop/)
+
+To set up and run the services using Docker Compose, follow these steps:
+
+1. Build the docker images from the root of the project directory.
+
+`docker compose build`
+
+2. Start the docker containers
+
+`docker compose up`
+
+## API service overview
+
+The **API service** is a backend service that provides a GET method for interacting with the application that returns a list of users to the ui.
+
+## UI service overview
+
+The **UI service** is the frontend of the application, built with Vite and React.
+
+A user interface for:
+
+-   Searching and filtering users by name and email
+-   Displaying attendance status (attended or absent)
+
+### Accessing the application built with React & Vite,
+
+Once the UI service is running in a Docker container, you can access the React app at the following URL:
+
+-   **React App**: [http://localhost:5173](http://localhost:5173)
+
+### Accessing Storybook
+
+Storybook is a separate interface for developing and viewing UI components in isolation. You can access Storybook at the following URL once the `ui` service is running:
+
+-   **Storybook**: [http://localhost:6006](http://localhost:6006)
+
+### Running Tests from Docker Container
+
+You can run tests from inside the Docker container using the following steps:
+
+1. **Test the React Components**:
+   To run Jest tests inside the Docker container, use the `npm run test` command on a separate terminal. This will run the tests and afterwards displays provide a covarage in your cli.
+
+    You can run this command inside the `ui` container by executing the following in your terminal:
+
+    ```bash
+    docker exec -it ui_container npm run test
+    ```
+
+> "🚀 I go above and beyond in engineering to deliver high-quality, efficient, and well-documented solutions, ensuring the best possible experience for both users and developers."

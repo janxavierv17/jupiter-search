@@ -1,0 +1,18 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore test coverage reports
+coverage/
+
+# Ignore build files if you're running tests directly in the container
+/dist/
+
+# Ignore Docker-related files (e.g., .dockerignore, Dockerfile)
+.dockerignore
+Dockerfile
+
+# Ignore any local environment configuration files
+.env
