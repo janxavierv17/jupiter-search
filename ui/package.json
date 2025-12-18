@@ -65,7 +65,7 @@
 		"jest-environment-jsdom": "^29.7.0",
 		"jest-fetch-mock": "^3.0.3",
 		"jest-transformer-svg": "^2.1.0",
-		"storybook": "^8.5.3",
+		"storybook": "^8.6.15",
 		"ts-jest": "^29.2.5",
 		"ts-jest-mock-import-meta": "^1.2.1",
 		"ts-node": "^10.9.2",
